@@ -145,7 +145,6 @@ while (alive) {
 
 <img src="https://github-readme-stats.vercel.app/api?username=abhim-5&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhim-5&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 ---
 
